@@ -17,6 +17,15 @@ I am a Computer Engineering student at UNIR, building practical skills in AWS, L
 - Python, Docker, CI/CD and Terraform (Infrastructure as Code)
 - English for technology and professional communication
 
+### Completed continuing education
+
+| Program | Institution | Hours | Issued |
+| --- | --- | ---: | --- |
+| Diplomado en Analítica de Datos en la Gestión Empresarial (Data Analytics in Business Management) | UNIR Colombia | 160 | February 2026 |
+| Continuing Education Certificate in Leadership | MIU City University Miami | 45 | June 2025 |
+
+**205 hours of completed continuing education**, complementing my technical training with data analytics, leadership, communication and emotional intelligence.
+
 ### Certification roadmap
 
 | Certification | Status | Target exam date |
@@ -59,6 +68,15 @@ Soy estudiante de Ingeniería Informática en UNIR y estoy desarrollando compete
 - Linux, redes, Git y GitHub
 - Python, Docker, CI/CD y Terraform (infraestructura como código)
 - Inglés técnico y comunicación profesional
+
+### Formación complementaria completada
+
+| Programa | Institución | Horas | Expedición |
+| --- | --- | ---: | --- |
+| Diplomado en Analítica de Datos en la Gestión Empresarial | UNIR Colombia | 160 | Febrero de 2026 |
+| Continuing Education Certificate in Leadership (Educación Continua en Liderazgo) | MIU City University Miami | 45 | Junio de 2025 |
+
+**205 horas de formación complementaria completada**, que complementan mi preparación técnica con analítica de datos, liderazgo, comunicación e inteligencia emocional.
 
 ### Ruta de certificaciones
 
